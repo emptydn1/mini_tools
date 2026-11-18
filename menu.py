@@ -15,6 +15,7 @@ from mumu_tool.tool_game.utils import auto_click, auto_luom, test_click
 from pathlib import Path
 import subprocess
 import sys
+import os
 
 
 def run_menu(title, menu_dict):
@@ -95,5 +96,6 @@ main_menu = {
     "3": ("auto click", auto_click),
     "4": ("auto luom", auto_luom),
     "5": ("test click", test_click),
-    "6": ("rao ban", rao_ban),
+    # "6": ("rao ban", rao_ban),
+    "6": ("lien dau", lambda: subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "lien_dau.py")])),
 }
