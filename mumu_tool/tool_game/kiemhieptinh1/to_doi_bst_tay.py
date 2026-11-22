@@ -440,8 +440,16 @@ def todoi_tay():
             time.sleep(0.3)
             tap(port, 760, 230)
 
+    def thu_nho_tab():
+        hwnd = win32gui.GetForegroundWindow()
+        port = windows.get(hwnd)
+
+        if port:
+            win32gui.ShowWindow(hwnd, win32con.SW_RESTORE)
+
     hotkeys = {
         "d": todoi,
+        "v": thu_nho_tab,
     }
 
     for key, func in hotkeys.items():
@@ -449,6 +457,7 @@ def todoi_tay():
 
     print("\n===== BST =====")
     print("d: to doi")
+    print("v: thu nho")
     print("q: Thoát")
 
     try:
