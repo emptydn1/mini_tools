@@ -426,3 +426,33 @@ def to_doi_bst_tay():
     # Xóa toàn bộ hotkey
     for key in hotkeys:
         keyboard.remove_hotkey(key)
+
+
+def todoi_tay():
+    check_shells_created()
+
+    def todoi():
+        hwnd = win32gui.GetForegroundWindow()
+        port = windows.get(hwnd)
+
+        if port:
+            tap(port, 820, 145)
+            time.sleep(0.3)
+            tap(port, 760, 230)
+
+    hotkeys = {
+        "d": todoi,
+    }
+
+    for key, func in hotkeys.items():
+        keyboard.add_hotkey(key, func)
+
+    print("\n===== BST =====")
+    print("d: to doi")
+    print("q: Thoát")
+
+    try:
+        keyboard.wait("q")
+    finally:
+        for key in hotkeys:
+            keyboard.remove_hotkey(key)

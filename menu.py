@@ -6,7 +6,7 @@ và vòng lặp chạy menu dùng chung.
 from mumu_tool.tool_game.mumu.control import openAllmumuplayer, hoangdnvn, menu_nhap_theo_danh_sach
 from mumu_tool.tool_game.kiemhieptinh1.hoa_dang import vi_tri_hoa_dang, vut_do_hoa_dang, screenshot_mode
 from mumu_tool.tool_game.kiemhieptinh1.cay_van import cay_van
-from mumu_tool.tool_game.kiemhieptinh1.to_doi_bst_tay import to_doi_bst_tay, loop_to_doi_bst
+from mumu_tool.tool_game.kiemhieptinh1.to_doi_bst_tay import to_doi_bst_tay, loop_to_doi_bst, todoi_tay
 from mumu_tool.tool_game.kiemhieptinh1.giao_dich_van import giao_dich_van_Hoang, giao_dich_van_Huy
 from mumu_tool.tool_game.kiemhieptinh1.tool_vut_exp import tool_vut_exp
 from mumu_tool.tool_game.kiemhieptinh1.da_tau import lam_da_tau, vut_do_da_tau
@@ -98,4 +98,5 @@ main_menu = {
     "5": ("test click", test_click),
     # "6": ("rao ban", rao_ban),
     "6": ("lien dau", lambda: subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "lien_dau.py")])),
+    "7": ("to doi", todoi_tay),
 }
