@@ -39,7 +39,7 @@ def ngamy_buff():
             return
 
         # tap_points(pointsTeam, 0.5, active_devices)
-        tap_points(pointsTeam, 0.3, active_devices)
+        tap_points(pointsTeam, 6, active_devices)
 
     # ---- Vòng lặp chạy liên tục addTeam ----
     def addTeam_loop():
