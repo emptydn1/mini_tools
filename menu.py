@@ -13,8 +13,6 @@ from mumu_tool.tool_game.kiemhieptinh1.da_tau import lam_da_tau, vut_do_da_tau
 from mumu_tool.tool_game.kiemhieptinh1.rao_ban import rao_ban
 from mumu_tool.tool_game.utils import auto_click, auto_luom, test_click
 
-from mumu_tool.tool_game.kiemhieptinh1.ngamy_buff import ngamy_buff
-
 from pathlib import Path
 import subprocess
 import sys
@@ -103,5 +101,4 @@ main_menu = {
     "6": ("lien dau", lambda: subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "lien_dau.py")])),
     "7": ("nga my", lambda: subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "ngamy.py")])),
     "8": ("to doi", todoi_tay),
-    "9": ("nga my buff", ngamy_buff),
 }
