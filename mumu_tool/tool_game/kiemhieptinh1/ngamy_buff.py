@@ -4,10 +4,17 @@ import time
 import win32gui
 import win32con
 
-from mumu_tool.config import merge_devices
 from mumu_tool.adb_core import check_shells_created, tap_points, input_text, tap, input_text_list
 from mumu_tool.window_map import windows
 from mumu_tool.tool_game.utils import QuanLyTaiKhoan
+
+merge_devices = {
+    "clone-21": 17088,
+    "clone-22": 17120,
+    "clone-23": 17152,
+    "clone-24": 17184,
+    "clone-25": 17216,
+}
 
 
 def ngamy_buff():
