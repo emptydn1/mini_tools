@@ -100,6 +100,6 @@ main_menu = {
     # "6": ("rao ban", rao_ban),
     "6": ("lien dau", lambda: subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "lien_dau.py")])),
     "7": ("nga my", lambda: subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "ngamy.py")])),
-    "7": ("buff mau", lambda: subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "buff.py")])),
-    "8": ("to doi", todoi_tay),
+    "8": ("buff mau", lambda: subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "buff.py")])),
+    "9": ("to doi", todoi_tay),
 }
