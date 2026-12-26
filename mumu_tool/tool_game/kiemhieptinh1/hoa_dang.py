@@ -121,6 +121,7 @@ def vi_tri_hoa_dang():
         "v": lambda: posHoaDang("may4"),
         "b": lambda: posHoaDang("may5"),
         "n": lambda: posHoaDang("may6"),
+        "l": lambda: posHoaDang("may7"),
         "g": lambda: turnOffAuto("tat_nhat_do"),
         "h": lambda: turnOffAuto("tat_mua_do"),
         "j": lambda: turnOffAuto("tat_tan_cong"),
@@ -138,6 +139,7 @@ def vi_tri_hoa_dang():
     print("v: vị trí map của may4")
     print("b: vị trí map của may5")
     print("n: vị trí map của may6")
+    print("l: vị trí map của may7")
     print("g: tắt nhặt đồ")
     print("h: tắt mua đồ")
     print("j: tắt tự động đánh")
